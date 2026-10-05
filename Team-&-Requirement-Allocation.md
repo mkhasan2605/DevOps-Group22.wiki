@@ -21,11 +21,11 @@ six members of Group 22 for implementation.
 
 | Team Member | Matriculation Number | GitHub Username | Requirements |
 |---|---|---|---:|
-| Sandiisme | `TBC` | `Sandiisme` | 5 |
-| MoeSwamPyae | `TBC` | `40858561-MoeSwamPyae` | 5 |
+| Sandiisme | `40841071` | `Sandiisme` | 5 |
+| MoeSwamPyae | `40858561` | `40858561-MoeSwamPyae` | 5 |
 | Yashiro | `TBC` | `yashiroexe123456-cmd` | 5 |
 | Raysharris | `TBC` | `raysharris822-sketch` | 5 |
-| Ye Yint Aung | `TBC` | `YeYintAung` | 5 |
+| Ye Yint Aung | `40840498` | `YeYintAung` | 5 |
 | Mohammad Hasan | `40805651` | `mkhasan2605` | 7 |
 | **Total** | | | **32** |
 
