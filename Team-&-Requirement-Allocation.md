@@ -2,235 +2,156 @@
 
 ## Functional Requirements
 
-The following functional requirements are derived from the
-**SET09803 DevOps Coursework Specification**.
+The **SET09803 DevOps coursework specification** lists **32 requirements**. Group 22 numbers them **R01–R32 in the order the specification lists them**. The same IDs are used in GitHub issue titles, branch names, use cases and the README evidence table.
 
-The coursework specification states that there are **32 requirements**
-in total. These requirements define the functionality that the
-population-reporting system is expected to provide.
-
-The requirements have been organised into functional areas and
-allocated between the six members of Group 22 for implementation.
-
-> **Note:** The requirement IDs (R01–R32) are Group 22's internal
-> identifiers used to organise and track the requirements.
+Requirements are grouped into **six functional areas**. Each area has **one use case** and **one owner** (two owners for city reports), so nobody waits on anyone else's code.
 
 ---
 
 # Team Allocation
 
-| Team Member | Matriculation Number | GitHub Username | Functional Area | Requirements |
-|---|---|---|---|---:|
-| MoeSwamPyae | `40858561` | `40858561-MoeSwamPyae` | Country Reports | 6 |
-| Yashiro | `TBC` | `yashiroexe123456-cmd` | City Reports – General | 5 |
-| Raysharris | `TBC` | `raysharris822-sketch` | City Reports – Top N | 5 |
-| Ye Yint Aung | `40840498` | `YeYintAung` | Capital City Reports | 6 |
-| Mohammad Hasan | `40805651` | `mkhasan2605` | Population Reports – Geographic | 5 |
-| Sandiisme | `40841071` | `Sandiisme` | Population Information & Language | 5 |
-| **Total** | | | | **32** |
+| Team Member    | GitHub Username        | Functional Area                  | Requirements | Count |
+| -------------- | ---------------------- | -------------------------------- | ------------ | ----: |
+| MoeSwamPyae    | `40858561-MoeSwamPyae` | Country Reports                  | R01–R06      |     6 |
+| Yashiro        | `yashiroexe123456-cmd` | City Reports – All cities        | R07–R11      |     5 |
+| Raysharris     | `raysharris822-sketch` | City Reports – Top N cities      | R12–R16      |     5 |
+| Ye Yint Aung   | `YeYintAung`           | Capital City Reports             | R17–R22      |     6 |
+| Mohammad Hasan | `mkhasan2605`          | Population Breakdowns & Language | R23–R25, R32 |     4 |
+| Sandiisme      | `Sandiisme`            | Population Information           | R26–R31      |     6 |
+| **Total**      |                        |                                  |              | **32** |
+
+> Mohammad Hasan has fewer requirements because he set up the project infrastructure (Maven, Docker, CI, project board). See issues #8–#11.
 
 ---
 
 # Functional Areas and Use Cases
 
-The requirements have been grouped into six high-level functional
-areas/use cases.
+| Use Case | Functional Area        | Requirements | Owner(s)            | File                                       |
+| -------- | ---------------------- | ------------ | ------------------- | ------------------------------------------ |
+| **UC01** | Country Reports        | R01–R06      | MoeSwamPyae         | `use-cases/UC01-country-reports.md`        |
+| **UC02** | City Reports           | R07–R16      | Yashiro, Raysharris | `use-cases/UC02-city-reports.md`           |
+| **UC03** | Capital City Reports   | R17–R22      | Ye Yint Aung        | `use-cases/UC03-capital-city-reports.md`   |
+| **UC04** | Population Breakdowns  | R23–R25      | Mohammad Hasan      | `use-cases/UC04-population-breakdowns.md`  |
+| **UC05** | Population Information | R26–R31      | Sandiisme           | `use-cases/UC05-population-information.md` |
+| **UC06** | Language Report        | R32          | Mohammad Hasan      | `use-cases/UC06-language-report.md`        |
 
-These groupings are intended to provide a clear structure for the
-project and do not replace the individual R01–R32 requirements.
+All six appear as ellipses on one diagram:
 
-| Use Case | Functional Area | Requirements | Responsible Team Member(s) |
-|---|---|---|---|
-| **UC01** | Country Reports | R01–R06 | MoeSwamPyae |
-| **UC02** | City Reports | R07–R16 | Yashiro, Raysharris |
-| **UC03** | Capital City Reports | R17–R22 | Ye Yint Aung |
-| **UC04** | Population Reports | R23–R25, R27–R28 | Mohammad Hasan |
-| **UC05** | View Population Information | R26, R29–R31 | Sandiisme |
-| **UC06** | Language Population Report | R32 | Sandiisme |
-
-> **Note:** The six use cases are Group 22's proposed functional
-> grouping of the coursework requirements. The coursework specification
-> requires full use cases and a use case diagram but does not prescribe
-> an exact number of use cases.
+`use-cases/use-case-diagram.svg`
 
 ---
 
 # Requirement Allocation
 
-## UC01 – Country Reports
+## UC01 – Country Reports · MoeSwamPyae
 
-### MoeSwamPyae
+**Columns:** Code, Name, Continent, Region, Population, Capital.
 
-**Functional Area:** Country Reports
-
-| ID | Functional Requirement |
-|---|---|
-| **R01** | All countries in the world organised by largest population to smallest |
-| **R02** | All countries in a continent organised by largest population to smallest |
-| **R03** | All countries in a region organised by largest population to smallest |
-| **R04** | Top N populated countries in the world |
-| **R05** | Top N populated countries in a continent |
-| **R06** | Top N populated countries in a region |
-
-**Use Case:** `UC01 - Country Reports`
+| ID      | Functional Requirement                                                        |
+| ------- | ----------------------------------------------------------------------------- |
+| **R01** | All the countries in the world organised by largest population to smallest.   |
+| **R02** | All the countries in a continent organised by largest population to smallest. |
+| **R03** | All the countries in a region organised by largest population to smallest.    |
+| **R04** | The top N populated countries in the world where N is provided by the user.   |
+| **R05** | The top N populated countries in a continent where N is provided by the user. |
+| **R06** | The top N populated countries in a region where N is provided by the user.    |
 
 ---
 
 ## UC02 – City Reports
 
-### Yashiro
+**Columns:** Name, Country, District, Population.
 
-**Functional Area:** City Reports – General
+**Shared code:** whoever merges first creates `City` and `CityReports`. The other person adds methods.
 
-| ID | Functional Requirement |
-|---|---|
-| **R07** | All cities in the world organised by largest population to smallest |
-| **R08** | All cities in a continent organised by largest population to smallest |
-| **R09** | All cities in a region organised by largest population to smallest |
-| **R10** | All cities in a country organised by largest population to smallest |
-| **R11** | All cities in a district organised by largest population to smallest |
+### Yashiro – All cities
 
-**Use Case:** `UC02 - City Reports`
+| ID      | Functional Requirement                                                     |
+| ------- | -------------------------------------------------------------------------- |
+| **R07** | All the cities in the world organised by largest population to smallest.   |
+| **R08** | All the cities in a continent organised by largest population to smallest. |
+| **R09** | All the cities in a region organised by largest population to smallest.    |
+| **R10** | All the cities in a country organised by largest population to smallest.   |
+| **R11** | All the cities in a district organised by largest population to smallest.  |
 
----
+### Raysharris – Top N cities
 
-### Raysharris
-
-**Functional Area:** City Reports – Top N
-
-| ID | Functional Requirement |
-|---|---|
-| **R12** | Top N populated cities in the world |
-| **R13** | Top N populated cities in a continent |
-| **R14** | Top N populated cities in a region |
-| **R15** | Top N populated cities in a country |
-| **R16** | Top N populated cities in a district |
-
-**Use Case:** `UC02 - City Reports`
-
-> Yashiro and Raysharris are both working within **UC02 - City
-> Reports**, but have separate requirement responsibilities.
+| ID      | Functional Requirement                                                     |
+| ------- | -------------------------------------------------------------------------- |
+| **R12** | The top N populated cities in the world where N is provided by the user.   |
+| **R13** | The top N populated cities in a continent where N is provided by the user. |
+| **R14** | The top N populated cities in a region where N is provided by the user.    |
+| **R15** | The top N populated cities in a country where N is provided by the user.   |
+| **R16** | The top N populated cities in a district where N is provided by the user.  |
 
 ---
 
-## UC03 – Capital City Reports
+## UC03 – Capital City Reports · Ye Yint Aung
 
-### Ye Yint Aung
+**Columns:** Name, Country, Population.
 
-**Functional Area:** Capital City Reports
-
-| ID | Functional Requirement |
-|---|---|
-| **R17** | All capital cities in the world organised by largest population to smallest |
-| **R18** | All capital cities in a continent organised by largest population to smallest |
-| **R19** | All capital cities in a region organised by largest population to smallest |
-| **R20** | Top N populated capital cities in the world |
-| **R21** | Top N populated capital cities in a continent |
-| **R22** | Top N populated capital cities in a region |
-
-**Use Case:** `UC03 - Capital City Reports`
+| ID      | Functional Requirement                                                             |
+| ------- | ---------------------------------------------------------------------------------- |
+| **R17** | All the capital cities in the world organised by largest population to smallest.   |
+| **R18** | All the capital cities in a continent organised by largest population to smallest. |
+| **R19** | All the capital cities in a region organised by largest to smallest.               |
+| **R20** | The top N populated capital cities in the world where N is provided by the user.   |
+| **R21** | The top N populated capital cities in a continent where N is provided by the user. |
+| **R22** | The top N populated capital cities in a region where N is provided by the user.    |
 
 ---
 
-## UC04 – Population Reports
+## UC04 – Population Breakdowns · Mohammad Hasan
 
-### Mohammad Hasan
+**Columns:** Name, Population, Population in cities (%), Population not in cities (%).
 
-**Functional Area:** Population Reports – Geographic
-
-| ID | Functional Requirement |
-|---|---|
-| **R23** | Population of people, people living in cities, and people not living in cities in each continent |
-| **R24** | Population of people, people living in cities, and people not living in cities in each region |
-| **R25** | Population of people, people living in cities, and people not living in cities in each country |
-| **R27** | Population of the world |
-| **R28** | Population of a continent |
-
-**Use Case:** `UC04 - Population Reports`
+| ID      | Functional Requirement                                                                                |
+| ------- | ----------------------------------------------------------------------------------------------------- |
+| **R23** | The population of people, people living in cities, and people not living in cities in each continent. |
+| **R24** | The population of people, people living in cities, and people not living in cities in each region.    |
+| **R25** | The population of people, people living in cities, and people not living in cities in each country.   |
 
 ---
 
-## UC05 – View Population Information
+## UC05 – Population Information · Sandiisme
 
-### Sandiisme
+**Output:** the name and the total population.
 
-**Functional Area:** Population Information
-
-| ID | Functional Requirement |
-|---|---|
-| **R26** | Population of a city |
-| **R29** | Population of a region |
-| **R30** | Population of a country |
-| **R31** | Population of a district |
-
-**Use Case:** `UC05 - View Population Information`
+| ID      | Functional Requirement         |
+| ------- | ------------------------------ |
+| **R26** | The population of the world.   |
+| **R27** | The population of a continent. |
+| **R28** | The population of a region.    |
+| **R29** | The population of a country.   |
+| **R30** | The population of a district.  |
+| **R31** | The population of a city.      |
 
 ---
 
-## UC06 – Language Population Report
+## UC06 – Language Report · Mohammad Hasan
 
-### Sandiisme
-
-**Functional Area:** Language Population
-
-| ID | Functional Requirement |
-|---|---|
-| **R32** | Number of people who speak Chinese, English, Hindi, Spanish and Arabic, including percentage of world population |
-
-**Use Case:** `UC06 - Language Population Report`
+| ID      | Functional Requirement                                                                                                                                          |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R32** | The number of people who speak Chinese, English, Hindi, Spanish and Arabic, from greatest number to smallest, including the percentage of the world population. |
 
 ---
 
-# Requirement Ownership
+# Workflow for Each Requirement
 
-Each functional requirement has one primary owner responsible for
-implementation and tracking.
+1. **Create a GitHub issue** titled `R<ID> – <requirement>`. Write it as a **user story** with **acceptance criteria**. It appears on the project board automatically.
+2. **Assign yourself**, add the area label, and set **Sprint** when the team agrees.
+3. Move the card to **In Progress** and create a branch from `develop`: `feature/<issue-number>-<short-name>`.
+4. Test the SQL first, then implement the requirement.
+5. Open a **Pull Request into `develop`** with `Closes #<issue-number>`. Move the card to **In PR**.
+6. A **teammate reviews** it. CI must be green.
+7. Merge. The issue closes and the card moves to **Done** automatically.
+8. Add the screenshot to the README evidence table.
 
-| Requirement Range | Primary Owner | Area |
-|---|---|---|
-| R01–R06 | MoeSwamPyae | Country Reports |
-| R07–R11 | Yashiro | City Reports – General |
-| R12–R16 | Raysharris | City Reports – Top N |
-| R17–R22 | Ye Yint Aung | Capital City Reports |
-| R23–R25, R27–R28 | Mohammad Hasan | Population Reports – Geographic |
-| R26, R29–R31 | Sandiisme | Population Information |
-| R32 | Sandiisme | Language Population Report |
+Worked example: `docs/WORKFLOW-EXAMPLE.md` (R23–R25).
 
 ---
 
-# GitHub Issue and Project Workflow
-
-For each assigned functional requirement, the responsible team member
-should:
-
-1. Add the requirement to the **Group 22 Product Backlog**.
-2. Create a **GitHub Issue** for the requirement.
-3. Write the requirement as a **User Story**.
-4. Define **Acceptance Criteria**.
-5. Assign the Issue to the responsible team member.
-6. Link the Issue to the appropriate **Use Case**.
-7. Add the Issue to the appropriate **Sprint** when agreed by the team.
-8. Move the Issue through the GitHub Project workflow as work progresses.
-9. Implement the requirement using the team's Git workflow.
-10. Create a Pull Request for peer review.
-11. Address any review comments.
-12. Merge the approved Pull Request into `develop`.
-
----
-
-# Suggested GitHub Project Workflow
-
-The team should use a shared GitHub Project to track the work.
-
-Suggested workflow:
+# Project Board
 
 ```text
-Product Backlog
-       ↓
-Sprint Backlog
-       ↓
-Working
-       ↓
-In Review
-       ↓
-Complete
+Todo  →  In Progress  →  In PR  →  Done
