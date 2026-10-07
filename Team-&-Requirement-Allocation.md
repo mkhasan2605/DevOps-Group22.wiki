@@ -2,7 +2,7 @@
 
 ## Functional Requirements
 
-The **SET09803 DevOps coursework specification** lists **32 requirements**. Group 22 numbers them **R01–R32 in the order the specification lists them**. The same IDs are used in GitHub issue titles, branch names, use cases and the README evidence table.
+The **SET09803 DevOps coursework specification** lists **32 requirements**. Group 22 numbers them **R01–R32 in the order the specification lists them**. 
 
 Requirements are grouped into **six use cases**. Each person owns **their own Java classes**, so nobody edits anyone else's files and nobody waits on anyone else's code.
 
@@ -161,8 +161,3 @@ Only **two files are shared**. Keep your changes to them small:
 
 - **`ReportPrinter.java`:** add **one** method for your report type, e.g. `printCountries`. Don't edit anyone else's method.
 - **`App.java`:** add **only your own lines** to `main`, under a comment with your use case, e.g. `// UC01 – Country reports`.
-
-**Before opening a PR:** run:
-
-```bash
-git pull origin develop
