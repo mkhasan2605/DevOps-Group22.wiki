@@ -13,7 +13,7 @@ Requirements are grouped into **six use cases**. Each person owns **their own Ja
 | Team Member    | Matriculation Number | Functional Area                         | Requirements      | Count |
 | -------------- | -------------------- | --------------------------------------- | ----------------- | ----: |
 | MoeSwamPyae    | `40858561`           | Country Reports                         | R01–R06           | 6 |
-| Yashiro        | `TBC`                | City Reports – All cities               | R07–R11           | 5 |
+| Yashiro        | `40841087`                | City Reports – All cities               | R07–R11           | 5 |
 | Raysharris     | `40840483`                | City Reports – Top N cities             | R12–R16           | 5 |
 | Ye Yint Aung   | `40840498`           | Capital City Reports                    | R17–R22           | 6 |
 | Mohammad Hasan | `40805651`           | World Population, Breakdowns & Language | R23–R25, R26, R32 | 5 |
