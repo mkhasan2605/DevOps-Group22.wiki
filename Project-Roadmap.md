@@ -16,19 +16,19 @@ following Scrum and DevOps practices.
 - [x] Sprint Board
 - [x] GitHub Wiki
 - [x] Code of Conduct
-- [ x] Maven project setup
-- [ x] Docker setup
-- [x ] GitHub Actions
-- [x ] Zube integration
+- [x] Maven project setup
+- [x] Docker setup
+- [x] GitHub Actions
+- [x] Zube integration
 
 ### 🟡 Phase 2 — Requirements & Planning
 - [x] Define all 32 requirements
-- [ x] Create User Stories and Acceptance Criteria
-- [x ] Add requirements to Product Backlog
-- [ x] Assign requirements to team members
-- [x ] Sprint planning
-- [ x] Create use cases
-- [ x] Create use-case diagram
+- [x] Create User Stories and Acceptance Criteria
+- [x] Add requirements to Product Backlog
+- [x] Assign requirements to team members
+- [x] Sprint planning
+- [x] Create use cases
+- [x] Create use-case diagram
 
 ### ⚪ Phase 3 — Development
 - [ ] Implement assigned requirements
@@ -39,11 +39,11 @@ following Scrum and DevOps practices.
 
 ### ⚪ Phase 4 — CI/CD & Release
 - [ ] Automated build and testing
-- [ ] Self-contained JAR
-- [ ] Docker image
-- [ ] GitHub Actions CI
+- [x] Self-contained JAR
+- [x] Docker image
+- [x] GitHub Actions CI
 - [ ] Test coverage
-- [ ] Code Review 1
+- [x] Code Review 1
 - [ ] Code Review 2
 - [ ] Final release
 - [ ] Final README and requirements evidence
