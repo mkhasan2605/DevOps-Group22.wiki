@@ -31,14 +31,14 @@ following Scrum and DevOps practices.
 - [x] Create use-case diagram
 
 ### ⚪ Phase 3 — Development
-- [ ] Implement assigned requirements
+- [x] Implement assigned requirements
 - [ ] Unit testing
 - [ ] Integration testing
 - [ ] Pull Requests and peer code reviews
 - [ ] Bug fixing
 
 ### ⚪ Phase 4 — CI/CD & Release
-- [ ] Automated build and testing
+- [x] Automated build and testing
 - [x] Self-contained JAR
 - [x] Docker image
 - [x] GitHub Actions CI
